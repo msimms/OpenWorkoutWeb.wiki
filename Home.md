@@ -6,7 +6,7 @@ Why develop an activity tracking website when there are so many other options av
 * Other workout trackers do not support strength-based exercises, such as pull-ups and push-ups (press-ups).
 * I think users should have control over their own data and this is only possible with an open source application.
 * There are some analytical ideas that I have that none of the major activity tracking websites perform.
-* Education. For the experience in performing full-stack software development.
+* Education. For the experience in performing full-stack software development: dealing with website deployment and scalability, and security issues.
 
 ## Quick Start:
 * Installing Your Own Server
