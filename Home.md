@@ -14,8 +14,15 @@ Why develop an activity tracking website when there are so many other options av
 </p>
 
 ## Quick Start:
-* Installing Your Own Server
-* Importing Data
+
+### Installing Your Own Server
+TODO
+
+### Importing Data
+TODO
+
+### Data Analysis
+TODO
 
 <p align="center">
 <img src="https://mikesimms.net/straen_images/WebActivity.png" alt="Activity View" width=256/>
