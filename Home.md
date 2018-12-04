@@ -13,15 +13,15 @@ Why develop an activity tracking website when there are so many other options av
 <img src="https://mikesimms.net/straen_images/Architecture.jpeg" alt="Architecture" width=512/>
 </p>
 
-## Quick Start:
+## How To
 
-### Installing Your Own Server
+### Install Your Own Server
 TODO
 
-### Importing Data
+### Import Data
 TODO
 
-### Data Analysis
+### Analyze Data
 TODO
 
 <p align="center">
