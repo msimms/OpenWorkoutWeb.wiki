@@ -1,4 +1,4 @@
-StraenWeb is a companion website to the Straen exercise monitoring app.
+StraenWeb is a workout tracking website and companion to the Straen mobile app. This is very much a work-in-progress, and is being done as a spare-time project, so set your expectations appropriately.
 
 ## Rationale
 Why develop an activity tracking website when there are so many other options available?
@@ -19,6 +19,12 @@ Why develop an activity tracking website when there are so many other options av
 TODO
 
 ### Import Data
+TODO
+
+### Tracking Aerobic Activities
+TODO
+
+### Tracking Strength Activities
 TODO
 
 ### Analyze Data
