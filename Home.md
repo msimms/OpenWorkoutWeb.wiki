@@ -5,12 +5,13 @@ Why develop an activity tracking website when there are so many other options av
 * I needed a companion website to the mobile app of the same name that I developed. I needed this to make the live tracking feature possible.
 * Other workout trackers do not support strength-based exercises, such as pull-ups and push-ups (press-ups).
 * I think users should have control over their own data and this is only possible with an open source application.
-* There are some analytical ideas that I have that none of the major activity tracking websites perform.
+There are some analytical ideas that I have that none of the major activity tracking websites perform.
+* I want to do some experiments with automatically generating workout plans. This will serve as the platform for this idea.
 * Education. For the experience in performing full-stack software development: dealing with website deployment and scalability, and security issues.
 
 ## Architecture
 <p align="center">
-<img src="https://mikesimms.net/straen_images/Architecture.jpeg" alt="Architecture" width=512/>
+<img src="https://mikesimms.net/straen_images/Architecture.jpeg" alt="Architecture" width=1024/>
 </p>
 
 ## How To
@@ -27,9 +28,15 @@ TODO
 ### Tracking Strength Activities
 TODO
 
+### Track Live Activities
+TODO
+
 ### Analyze Data
 TODO
 
 <p align="center">
 <img src="https://mikesimms.net/straen_images/WebActivity.png" alt="Activity View" width=256/>
 </p>
+
+### Generate Workout Plans
+TODO
