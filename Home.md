@@ -29,7 +29,7 @@ TODO
 TODO
 
 ### Track Live Activities
-TODO
+Tracking of live activities is supported when using the Straen iPhone app or the Straen Apple Watch app.
 
 ### Analyze Data
 TODO
