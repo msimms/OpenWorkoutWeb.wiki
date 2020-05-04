@@ -19,8 +19,19 @@ There are some analytical ideas that I have that none of the major activity trac
 ### Install Your Own Server
 TODO
 
+### Starting the Server
+Starting the server is quite straightforward. However, as the software is designed to work with multiple web frameworks as well as multiple mapping technologies, you will have to decide which ones are appropriate for your environment.
+
+#### Supported Web Frameworks
+* cherrypy
+* flask
+
+#### Supported Maps
+* Google Maps (requires providing an API key)
+* Open Street Maps
+
 ### Import Data
-TODO
+Location-based activities can be imported if they are provided in either GPX or TCX format.
 
 ### Tracking Aerobic Activities
 TODO
