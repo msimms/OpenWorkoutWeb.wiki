@@ -42,11 +42,15 @@ TODO
 ### Track Live Activities
 Tracking of live activities is supported when using the Straen iPhone app or the Straen Apple Watch app.
 
+<p align="center">
+<img src="https://mikesimms.net/straen_images/Web_Activity_Mobile.jpg" alt="Activity View" width=256/>
+</p>
+
 ### Analyze Data
 TODO
 
 <p align="center">
-<img src="https://mikesimms.net/straen_images/WebActivity.png" alt="Activity View" width=256/>
+<img src="https://mikesimms.net/straen_images/Web_Activity.png" alt="Activity View" width=512/>
 </p>
 
 ### Generate Workout Plans
