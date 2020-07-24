@@ -16,7 +16,7 @@ Why develop an activity tracking website when there are so many other options av
 
 ## How To
 
-### Install Your Own Server
+### Installing Your Own Server
 TODO
 
 ### Starting the Server
@@ -30,8 +30,10 @@ Starting the server is quite straightforward. However, as the software is design
 * Google Maps (requires providing an API key)
 * Open Street Maps
 
+Options are specified in the configuration file. An example configuration file (straen.config) is included with the source.
+
 ### Import Data
-Location-based activities can be imported if they are provided in either GPX or TCX format.
+Location-based activities can be imported if they are provided in either GPX, TCX, or FIT formats.
 
 ### Tracking Aerobic Activities
 TODO
