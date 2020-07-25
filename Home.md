@@ -32,6 +32,16 @@ Starting the server is quite straightforward. However, as the software is design
 
 Options are specified in the configuration file. An example configuration file (straen.config) is included with the source.
 
+To run the web service under the cherrypy framework:
+```
+python straen_cherrypy.py --config ~/Code/Scripts/DevOps/zaius/straen.config
+```
+
+To run the web service under the flask framework:
+```
+python start_flask.py --config ~/Code/Scripts/DevOps/zaius/straen.config
+```
+
 ### Import Data
 Location-based activities can be imported if they are provided in either GPX, TCX, or FIT formats.
 
@@ -57,3 +67,7 @@ TODO
 
 ### Generate Workout Plans
 TODO
+
+<p align="center">
+<img src="https://mikesimms.net/straen_images/Workout_Generation.png" alt="Activity View" width=512/>
+</p>
