@@ -11,7 +11,13 @@ Why develop an activity tracking website when there are so many other options av
 
 ## Architecture
 
-The software is written in python, with every attempt to have it work in both python2 and python3. As a web app, it requires a web framework. I have tried to keep the design flexible enough to support multiple frameworks, to both appease different audiences and also to allow the software to be relevant when the fashion in web frameworks changes. To this end, it currently supports cherrypy and flask.
+The software is written in python, with every attempt to have it work in both python2 and python3.
+
+As a web app, it requires a web framework. I have tried to keep the design flexible enough to support multiple frameworks, to both appease different audiences and also to allow the software to be relevant when the fashion in web frameworks changes. To this end, it currently supports cherrypy and flask with the implementation details for each being isolated in their own modules. The module App.py, contains the logic for handling each URL and is framework-agnostic.
+
+Likewise, the file Api.py contains all of the API handlers and is also framework-agnostic. Isolating this in it's own module also facilitates deploying the API as a microservice.
+
+Computationally expensive tasks are isolated from the main web app by means of the RabbitMQ messaging service. This allows the number of analysis clients to be easily expanded to meet the needs of the application.
 
 <p align="center">
 <img src="https://mikesimms.net/straen_images/Architecture.jpeg" alt="Architecture" width=1024/>
