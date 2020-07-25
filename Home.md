@@ -71,12 +71,12 @@ Tracking of live activities is supported when using the Straen iPhone app or the
 TODO
 
 <p align="center">
-<img src="https://mikesimms.net/straen_images/Web_Activity.png" alt="Activity View" width=512/>
+<img src="https://mikesimms.net/straen_images/Web_Activity.png" alt="Activity View" width=1024/>
 </p>
 
 ### Generate Workout Plans
 TODO
 
 <p align="center">
-<img src="https://mikesimms.net/straen_images/Workout_Generation.png" alt="Activity View" width=512/>
+<img src="https://mikesimms.net/straen_images/Workout_Generation.png" alt="Activity View" width= 1024/>
 </p>
