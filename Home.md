@@ -34,12 +34,12 @@ Options are specified in the configuration file. An example configuration file (
 
 To run the web service under the cherrypy framework:
 ```
-python straen_cherrypy.py --config ~/Code/Scripts/DevOps/zaius/straen.config
+python straen_cherrypy.py --config straen.config
 ```
 
 To run the web service under the flask framework:
 ```
-python start_flask.py --config ~/Code/Scripts/DevOps/zaius/straen.config
+python start_flask.py --config straen.config
 ```
 
 ### Import Data
