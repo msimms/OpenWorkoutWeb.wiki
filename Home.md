@@ -14,7 +14,7 @@ Why develop an activity tracking website when there are so many other options av
 <img src="https://mikesimms.net/straen_images/Architecture.jpeg" alt="Architecture" width=1024/>
 </p>
 
-## How To
+## How To Run a Server
 
 ### Installing Your Own Server
 TODO
@@ -42,7 +42,12 @@ To run the web service under the flask framework:
 python start_flask.py --config straen.config
 ```
 
-### Import Data
+## How To Run an Analysis Client
+TODO
+
+## User Guide
+
+### Importing Data
 Location-based activities can be imported if they are provided in either GPX, TCX, or FIT formats.
 
 ### Tracking Aerobic Activities
@@ -58,7 +63,7 @@ Tracking of live activities is supported when using the Straen iPhone app or the
 <img src="https://mikesimms.net/straen_images/Web_Activity_Mobile.jpg" alt="Activity View" width=256/>
 </p>
 
-### Analyze Data
+### Analyzing Data
 TODO
 
 <p align="center">
