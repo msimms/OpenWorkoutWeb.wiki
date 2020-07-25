@@ -10,6 +10,9 @@ Why develop an activity tracking website when there are so many other options av
 * Education. For the experience in performing full-stack software development: dealing with website deployment and scalability, and security issues.
 
 ## Architecture
+
+The software is written in python, with every attempt to have it work in both python2 and python3. As a web app, it requires a web framework. I have tried to keep the design flexible enough to support multiple frameworks, to both appease different audiences and also to allow the software to be relevant when the fashion in web frameworks changes. To this end, it currently supports cherrypy and flask.
+
 <p align="center">
 <img src="https://mikesimms.net/straen_images/Architecture.jpeg" alt="Architecture" width=1024/>
 </p>
