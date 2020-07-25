@@ -16,6 +16,10 @@ Why develop an activity tracking website when there are so many other options av
 
 ## How To Run a Server
 
+### Requirements
+* python (either python 2.7 or greater, or python 3)
+* A WSGI solution (if intending to use the flask front end)
+
 ### Installing Your Own Server
 TODO
 
