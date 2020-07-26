@@ -17,7 +17,7 @@ As a web app, it requires a web framework. I have tried to keep the design flexi
 
 Likewise, the file Api.py contains all of the API handlers and is also framework-agnostic. Isolating this in it's own module also facilitates deploying the API as a microservice.
 
-Computationally expensive tasks are isolated from the main web app by means of the RabbitMQ messaging service. This allows the number of analysis clients to be easily expanded to meet the needs of the application.
+Computationally expensive tasks are isolated from the main web app by means of the RabbitMQ messaging service. This allows the number of analysis clients to be easily expanded to meet the needs of the application. In the future, analysis clients could also be implemented in other languages, environments, etc. as needs arise.
 
 <p align="center">
 <img src="https://mikesimms.net/straen_images/Architecture.jpeg" alt="Architecture" width=1024/>
