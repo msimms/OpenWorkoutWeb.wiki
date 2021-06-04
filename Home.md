@@ -1,4 +1,4 @@
-This is a workout tracking website and optional companion to the Straen mobile app. This is very much a work-in-progress and is being done as a spare-time project, so set your expectations appropriately.
+This is a workout tracking website and optional companion to the Open Workout Tracker mobile app. This is very much a work-in-progress and is being done as a spare-time project, so set your expectations appropriately.
 
 ## Rationale
 Why develop an activity tracking website when there are so many other options available?
@@ -20,7 +20,7 @@ Likewise, the file **Api.py** contains all of the API handlers and is also frame
 Computationally expensive tasks are isolated from the main web app by means of the **RabbitMQ** messaging service. This allows the number of analysis clients to be easily expanded to meet the needs of the application. In the future, analysis clients could also be implemented in other languages, environments, etc. as needs arise.
 
 <p align="center">
-<img src="https://mikesimms.net/straen_images/Architecture.jpeg" alt="Architecture" width=1024/>
+<img src="https://github.com/msimms/OpenWorkoutWeb/blob/master/docs/architecture/Architecture.png?raw=true" alt="Architecture" width=1024/>
 </p>
 
 ## How To Run Your Own Server
@@ -70,7 +70,7 @@ TODO
 TODO
 
 ### Tracking Live Activities
-Tracking of live activities is supported when using the Straen iPhone app or the Straen Apple Watch app.
+Tracking of live activities is supported when using the companion phone or watch app.
 
 <p align="center">
 <img src="https://mikesimms.net/straen_images/Web_Activity_Mobile.jpg" alt="Activity View" align="center" width=256/>
