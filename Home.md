@@ -2,6 +2,7 @@ This is a workout tracking website and optional companion to the Open Workout Tr
 
 ## Rationale
 Why develop an activity tracking website when there are so many other options available?
+
 * I needed a companion website to the mobile app of the same name that I developed. I needed this to make the live tracking feature possible.
 * Other workout trackers do not support strength-based exercises, such as pull-ups and push-ups (press-ups).
 * I think users should have control over their own data and this is only possible with an open source application.
@@ -15,7 +16,7 @@ The software is written in python, with every attempt to have it work in both py
 
 Being a web app, it requires a web framework. I have tried to keep the design flexible enough to support multiple frameworks, to both appease different audiences and to allow the software to be relevant when the fashion in web frameworks changes. To this end, it currently supports **cherrypy** and **flask** with the implementation details for each being isolated in their own modules. The module **App.py**, contains the logic for handling each URL and is framework-agnostic.
 
-Likewise, the file **Api.py** contains all of the API handlers and is also framework-agnostic. Isolating this in it's own module also facilitates deploying the API as a microservice.
+Likewise, the file **Api.py** contains all of the API handlers and is also framework-agnostic. Isolating this in its own module also facilitates deploying the API as a microservice.
 
 Computationally expensive tasks are isolated from the main web app by means of the **RabbitMQ** messaging service. This allows the number of analysis clients to be easily expanded to meet the needs of the application. In the future, analysis clients could also be implemented in other languages, environments, etc. as needs arise.
 
@@ -100,7 +101,7 @@ Not yet implemented.
 Not yet implemented.
 
 #### iCal Access
-TODO
+Scheduled workouts are accessible in iCal format. The Workouts page contains the URL for the iCal server.
 
 ## API Access
 TODO
