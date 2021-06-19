@@ -88,7 +88,7 @@ TODO
 TODO
 
 <p align="center">
-<img src="https://github.com/msimms/OpenWorkoutWeb/blob/master/docs/images/workout_generation.png?raw=true" alt="Activity View" align="center" width= 1240/>
+<img src="https://github.com/msimms/OpenWorkoutWeb/blob/master/docs/images/workout_generation.png?raw=true" alt="Activity View" align="center" width=640 />
 </p>
 
 #### Run Plans
