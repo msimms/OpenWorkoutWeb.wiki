@@ -43,16 +43,16 @@ Starting the server is quite straightforward. However, as the software is design
 * Google Maps (requires providing an API key)
 * Open Street Maps
 
-Options are specified in the configuration file. An example configuration file (straen.config) is included with the source.
+Options are specified in the configuration file. An example configuration file (openworkout.config) is included with the source.
 
 To run the web service under the cherrypy framework:
 ```
-python straen_cherrypy.py --config straen.config
+python start_cherrypy.py --config openworkout.config
 ```
 
 To run the web service under the flask framework:
 ```
-python start_flask.py --config straen.config
+python start_flask.py --config openworkout.config
 ```
 
 ## How To Run Your Own Analysis Client
