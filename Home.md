@@ -12,39 +12,7 @@ Why develop an activity tracking website when there are so many other options av
 
 # [Architecture](https://github.com/msimms/OpenWorkoutWeb/wiki/Architecture)
 
-# [Running An Instance](https://github.com/msimms/OpenWorkoutWeb/wiki/Architecture)
-
-## How To Run Your Own Server
-
-### Requirements
-* python (either python 2.7 or greater, or python 3)
-* A WSGI solution (if intending to use the flask front end)
-
-### Installing Your Own Server
-The plan is to eventually provide a docker container for this. However, in the meantime, running the python setup.py script should resolve all dependencies.
-
-### Starting the Server
-Starting the server is quite straightforward. However, as the software is designed to work with multiple web frameworks as well as multiple mapping technologies, you will have to decide which ones are appropriate for your environment.
-
-#### Supported Web Frameworks
-* cherrypy
-* flask
-
-#### Supported Maps
-* Google Maps (requires providing an API key)
-* Open Street Maps
-
-Options are specified in the configuration file. An example configuration file (openworkout.config) is included with the source.
-
-To run the web service under the cherrypy framework:
-```
-python start_cherrypy.py --config openworkout.config
-```
-
-To run the web service under the flask framework:
-```
-python start_flask.py --config openworkout.config
-```
+# [Running An Instance](https://github.com/msimms/OpenWorkoutWeb/wiki/Running-An-Instance)
 
 ## How To Run Your Own Analysis Client
 TODO
