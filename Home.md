@@ -60,5 +60,4 @@ Not yet implemented.
 #### iCal Access
 Scheduled workouts are accessible in iCal format. The Workouts page contains the URL for the iCal server.
 
-## API Access
-TODO
+# [API Access](https://github.com/msimms/OpenWorkoutWeb/wiki/API-Access)
