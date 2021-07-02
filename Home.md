@@ -14,8 +14,7 @@ Why develop an activity tracking website when there are so many other options av
 
 # [Running An Instance](https://github.com/msimms/OpenWorkoutWeb/wiki/Running-An-Instance)
 
-## How To Run Your Own Analysis Client
-TODO
+# [Running An Analysis Client](https://github.com/msimms/OpenWorkoutWeb/wiki/Running-An-Analysis-Client)
 
 ## User Guide
 
