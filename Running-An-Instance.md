@@ -3,7 +3,9 @@
 * A WSGI solution (if intending to use the flask front end)
 
 ### Installing Your Own Server
-The plan is to eventually provide a docker container for this. However, in the meantime, running the python setup.py script should resolve all dependencies.
+The plan is to eventually provide a docker container for this. However, in the meantime, running the python setup.py script should resolve all language dependencies.
+
+A mongodb database and a rabbitmq message queue are also needed. The database is for storing all the things, while the message queue is for assigning work to the analysis clients.
 
 ### Starting the Server
 Starting the server is quite straightforward. However, as the software is designed to work with multiple web frameworks as well as multiple mapping technologies, you will have to decide which ones are appropriate for your environment.
