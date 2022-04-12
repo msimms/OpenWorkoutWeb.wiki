@@ -8,6 +8,6 @@ This is a workout tracking website and optional companion to the Open Workout Tr
 
 # [Running An Analysis Client](https://github.com/msimms/OpenWorkoutWeb/wiki/Running-An-Analysis-Client)
 
-# [User-Guide](https://github.com/msimms/OpenWorkoutWeb/wiki/User-Guide)
+# [User Guide](https://github.com/msimms/OpenWorkoutWeb/wiki/User-Guide)
 
 # [API Access](https://github.com/msimms/OpenWorkoutWeb/wiki/API-Access)
