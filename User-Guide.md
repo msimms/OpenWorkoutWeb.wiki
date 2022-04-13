@@ -1,7 +1,7 @@
 ## Importing Data
 Location-based activities can be imported if they are provided in either GPX, TCX, or FIT formats.
 
-## Tracking Aerobic Activities
+## Tracking Location-Based Activities
 TODO
 
 ## Tracking Strength Activities
