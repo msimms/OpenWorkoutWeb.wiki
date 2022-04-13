@@ -2,6 +2,8 @@ This is a workout tracking website and optional companion to the Open Workout Tr
 
 # [Rationale](https://github.com/msimms/OpenWorkoutWeb/wiki/Rationale)
 
+# [Quick Start](https://github.com/msimms/OpenWorkoutWeb/wiki/Quick-Start)
+
 # [Architecture](https://github.com/msimms/OpenWorkoutWeb/wiki/Architecture)
 
 # [Running An Instance](https://github.com/msimms/OpenWorkoutWeb/wiki/Running-An-Instance)
